@@ -1,0 +1,29 @@
+{
+  "name": "sherweb-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Sherweb Partner API — billing, subscriptions, and customer management",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "sherweb-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.15.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "sherweb", "billing", "subscriptions", "partner-api"],
+  "license": "MIT"
+}
